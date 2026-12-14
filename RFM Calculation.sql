@@ -1,5 +1,5 @@
 ﻿
-RFM Calculation 
+ 
 
 --Recency
 SELECT 
